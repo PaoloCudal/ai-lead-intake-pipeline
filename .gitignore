@@ -1,0 +1,8 @@
+.env
+*.pem
+*.key
+raw*.json
+private/
+n8n_data/
+node_modules/
+.DS_Store
