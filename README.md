@@ -8,6 +8,12 @@ Live demo: the contact form on [paolo-cudal-portfolio.vercel.app](https://paolo-
 
 ![n8n workflow canvas: intake, validation, enrichment, scoring, HubSpot, Slack alerts and draft checks](docs/screenshots/workflow-canvas.png)
 
+*The workflow in the n8n editor.*
+
+![A successful n8n execution: the green path shows every step the lead went through](docs/screenshots/workflow-execution.png)
+
+*A successful run in the executions view. Green nodes show the path one lead took.*
+
 ## How it works
 
 ```mermaid
@@ -64,6 +70,13 @@ The full rubric and guidance are in [`prompts/scoring-prompt.md`](prompts/scorin
 
 ## Example (fake data)
 
+![Slack alert for a Hot lead](docs/screenshots/slack-alert.png)
+
+![Draft reply posted in Slack for review](docs/screenshots/slack-draft.png)
+
+<details>
+<summary>Text version of the alert and the draft</summary>
+
 Slack alert:
 
 ```
@@ -89,6 +102,8 @@ You can book a 30-minute call at: https://example.com/book-a-call
 
 Paolo
 ```
+
+</details>
 
 ## Repository layout
 
