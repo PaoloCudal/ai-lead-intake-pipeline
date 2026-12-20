@@ -6,7 +6,7 @@ An [n8n](https://n8n.io) workflow that takes inbound leads from a website contac
 
 Live demo: the contact form on [paolo-cudal-portfolio.vercel.app](https://paolo-cudal-portfolio.vercel.app) feeds a private deployment of this workflow.
 
-<!-- ![Workflow canvas](docs/screenshots/workflow-canvas.png) -->
+![n8n workflow canvas: intake, validation, enrichment, scoring, HubSpot, Slack alerts and draft checks](docs/screenshots/workflow-canvas.png)
 
 ## How it works
 
@@ -145,10 +145,6 @@ The website side (form, Turnstile check and rate limiting) is a separate Next.js
 - Slack approve button that sends the reviewed draft through Gmail.
 - A review step that checks drafts against the lead's message before they reach Slack.
 - Auto-send only after enough real-world use.
-
-## Sharing your own export
-
-Never commit a raw n8n export. Run `tools/sanitize_n8n_workflow.py` first, then read the result before you publish it. Never commit `.env`, API keys, private keys or encryption keys.
 
 ## License
 
