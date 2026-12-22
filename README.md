@@ -74,6 +74,10 @@ The full rubric and guidance are in [`prompts/scoring-prompt.md`](prompts/scorin
 
 ![Draft reply posted in Slack for review](docs/screenshots/slack-draft.png)
 
+![HubSpot contact list: the same lead saved with its source, score and reasoning](docs/screenshots/hubspot-contact.png)
+
+*The same lead saved in HubSpot with its source, score and the model's reasoning.*
+
 <details>
 <summary>Text version of the alert and the draft</summary>
 
